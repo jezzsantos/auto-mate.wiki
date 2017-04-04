@@ -27,6 +27,6 @@ We have to distance ourselves from the idea that this is another code generator 
 In nupattern, we generated C# code and various code-gen patterns to separate the following kinds of code:
 
 * Code that was controlled by the toolkit (*.gen.any) - usually using partial classes.
-* Code that was created once by the toolkit, then controlled by developer. (*.any) - usually using partial classes paierd with generated code
+* Code that was created once by the toolkit, then controlled by developer. (*.any) - usually using partial classes paired with generated code
 
 We still need these kinds of files. Let's call them duplex and oneway generation patterns. Now we will need to keep track in some manifest of what files are which.

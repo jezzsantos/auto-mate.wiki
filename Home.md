@@ -68,3 +68,4 @@ There are perhaps two strategies for managing where code can be injected:
 1. for the toolkit to understand the structure, hierarchy (and style rules of the developer), and what type of snippet is being written (i.e. a declared constant, versus method, versus delegate etc).
 2. the developer could leave a marker in the file (i.e. a structured comment) to signify the insertion point, which the toolkit would lookup.
 
+For 1. We would need a framework that already understood many languages and woudl allow us to inject code into the file at referenceable places in the file. i.e. "add a constant declaration called 'SettingName' with value '34'". Or: write this text in constants section of the file "public const string SettingName = '34';" and then reformat the code.

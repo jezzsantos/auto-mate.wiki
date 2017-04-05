@@ -44,3 +44,27 @@ We will still need these kinds of files.
 Let's call them 'twoway' and 'oneway' generation patterns. 
 
 We will then need to keep track in some manifest of what files are which, instead of polluting the source code with that info. (could also be in a single json file at root of project i.e. 'auto-mate.json')
+
+## Written Blocks
+
+In nupattern, we generated whole files of code, and we had commands to handle everything else.
+This was a good start but in reality, many software patterns are known to the developer as a set of changes that need to be made in one or more files within the code base, depending on how the code base is structures and organized.
+
+Therefore, when a pattern is repeated, the artifacts that are actually written to are (1) many, and (2) code/config snippets are also written into many places in the codebase. 
+
+Some of those artifacts will be newly created standalone files with a one to mapping to the instance of the pattern, but many will be code snippets injected into existing files at predictable places.
+
+The developer is going to want to define both kinds to repeat their whole pattern.
+
+The toolkit will need to know:
+
+* The collection of new files that are going to be created as a whole (defined by pattern)
+* The collection of existing files that are going to be updated by injecting a snippet (defined by pattern)
+
+In most programming languages the code/configuration structures in each file are well known and vary enormously between languages. Understanding enough languages and configuration file structures is going to be a big challenge.
+
+There are perhaps two strategies for managing where code can be injected:
+
+1. for the toolkit to understand the structure, hierarchy (and style rules of the developer), and what type of snippet is being written (i.e. a declared constant, versus method, versus delegate etc).
+2. the developer could leave a marker in the file (i.e. a structured comment) to signify the insertion point, which the toolkit would lookup.
+

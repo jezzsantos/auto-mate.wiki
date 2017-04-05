@@ -14,9 +14,9 @@ We may choose to separate the authoring experience from the runtime experience.
 * Authoring - (defining the toolkit) the identification of the patterns and creation of the templates and assets, creating the commands
 * Runtime - (running the toolkit) running the commands, writing using the templates
 
-We may choose for example to do authoring in the browser on a central SAAS site (that examines the code and teases out the patterns) and lets the author define the commands
+We may choose for example to do authoring in the browser on a central SAAS site (that examines the code and teases out the patterns) and lets the author define the commands. That way everyone gets the same experience, and we stay out of the IDE's, and we will get a better UX there than in any one tool. No more managing various versions of various plugins to the various IDE's.
 
-We may choose to use open source tools to do the [runtime] generation (i.e. automating yeoman, resharper, T4 templates etc) depending on the developer tool-chain and platform. 
+We may choose to use open source tools to do the [runtime] generation (i.e. automating yeoman, resharper, T4 templates etc) depending on the developer tool-chain and platform. Such as 'gulp' or 'npm' tasks, or other runners on the various platforms.
 
 We might then store any generation artifacts and model configuration in the developers account (to be exportable when offline for running with tools).
 

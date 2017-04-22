@@ -1,5 +1,7 @@
 (This documentation is pre-release)
 
+RE: [NuPattern Dying](https://github.com/NuPattern/NuPattern/issues/4)
+
 # Design Goals
 
 _(What we learned from the [NuPattern](https://github.com/nupattern/nupattern) project)_
